@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Página Semántica</title>
+</head>
+
+<body>
+
+  <header>
+    <h1>Bienvenido a mi blog</h1>
+  </header>
+<nav>
+  <ul>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="#imagenes">Galería</a></li>
+    <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+  </ul>
+</nav>
+  <main>
+  <section id="blog">
+    <h2>Blog</h2>
+    <article>
+      <h3>Primer artículo</h3>
+      <p>Contenido del primer artículo...</p>
+    </article>
+    <article>
+      <h3>Segundo artículo</h3>
+      <p>Contenido del segundo artículo...</p>
+    </article>
+  </section>
+  <section id="imagenes">
+    <h2>Galería</h2>
+    <img src="imagen1.jpeg" alt="Poema Alejandra Pizarnik">
+    <img src="imagen2.jpeg" alt="Poema Edgar Allan Poe">
+  </section>
+  <section id="tabla-datos">
+    <h2>Datos de contacto</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Teléfono</th>
+          <th>Correo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Karito</td>
+          <td>3115257852</td>
+          <td>karollorduz1028@gmail.com</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3">Tabla de ejemplo</td>
+        </tr>
+      </tfoot>
+    </table>
+  </section>
+  <section id="registro">
+    <h2>Formulario de Registro</h2>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Información Personal</legend>
+        <label for="nombreR">Nombre:</label>
+        <input type="text" id="nombreR" name="nombreR" required>
+  
+        <label for="apellidoR">Apellido:</label>
+        <input type="text" id="apellidoR" name="apellidoR" required>
+  
+        <label for="telefonoR">Teléfono:</label>
+        <input type="tel" id="telefonoR" name="telefonoR" required pattern="[0-9]{7,10}" maxlength="10">
+  
+        <label for="direccionR">Dirección:</label>
+        <input type="text" id="direccionR" name="direccionR" required>
+      </fieldset>
+  
+      <fieldset>
+        <legend>Preferencias y Género</legend>
+        <label for="gustos">Gustos:</label>
+        <input type="text" id="gustos" name="gustos">
+  
+        <label>Género:</label>
+        <input type="radio" id="masc" name="genero" value="masculino" required>
+        <label for="masc">Masculino</label>
+        <input type="radio" id="fem" name="genero" value="femenino" required>
+        <label for="fem">Femenino</label>
+      </fieldset>
+  
+      <button type="submit">Registrarse</button>
+    </form>
+  </section>
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form action="#" method="post">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+  
+      <label for="telefono">Teléfono:</label>
+      <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{7,10}">
+  
+      <label for="correo">Correo:</label>
+      <input type="email" id="correo" name="correo" required>
+  
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Mi Página Semántica</p>
+  </footer>
+
+</body>
+
+</html>
